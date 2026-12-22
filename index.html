@@ -446,10 +446,11 @@ h2{font-size:clamp(22px,3.6vw,30px);letter-spacing:-.02em;line-height:1.25;margi
 .result-line b{color:var(--ink)}
 .grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow);min-width:0}
-.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:nowrap}
 .model{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;font-weight:650;letter-spacing:.02em;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 7px;background:var(--bg)}
-.disc{background:var(--accent);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
-.disc small{font-weight:500;font-size:11px;opacity:.92}
+.disc{background:var(--accent);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.card-rule{align-self:flex-start;margin:4px 0 0;background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:650}
+.card-rule span{font-weight:500;opacity:.85;margin-left:3px}
 .card .cat{margin:4px 0 0;font-size:12.5px;color:var(--gold);font-weight:600}
 .card .cat span{color:var(--muted);font-weight:500;margin-left:3px}
 .card h3{margin:0;font-size:16px;line-height:1.45;letter-spacing:-.01em}
@@ -481,9 +482,9 @@ h2{font-size:clamp(22px,3.6vw,30px);letter-spacing:-.02em;line-height:1.25;margi
 .notice-box li span[lang]{display:block;color:var(--muted);font-size:13.5px}
 .faq-list{display:grid;gap:10px}
 details.faq{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
-details.faq summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;flex-direction:column;gap:2px;min-height:44px}
+details.faq summary{cursor:pointer;list-style:none;padding:15px 46px 15px 18px;display:block;min-height:44px;position:relative}
 details.faq summary::-webkit-details-marker{display:none}
-details.faq summary::after{content:"+";float:right;font-size:20px;line-height:1;color:var(--muted);margin-left:8px}
+details.faq summary::after{content:"+";position:absolute;right:18px;top:14px;font-size:22px;line-height:1.2;color:var(--muted)}
 details.faq[open] summary::after{content:"−"}
 .faq-q{font-weight:700;font-size:15.5px;padding-right:24px;display:block}
 .faq-q-zh{color:var(--muted);font-size:13.5px;display:block;padding-right:24px}
@@ -607,300 +608,330 @@ footer.site p{margin:0 0 6px}
       </div>
       <div class="grid-cards" id="catalog-grid">
 <article class="card" data-cat="outer" data-q="cw-ch-257 여성 겨울 캐시미어 울 후드 롱 코트">
-  <div class="card-top"><span class="model">CW-CH-257</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-257</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 겨울 캐시미어 울 후드 롱 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13886240566" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-257-joinus-cashmere-wool-hood-long-coat.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-277 여성 모 89% 혼방 하프 코트">
-  <div class="card-top"><span class="model">CW-CH-277</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-277</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 모 89% 혼방 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13880538968" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-277-joinus-wool-blend-half-coat.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ih-213 여성 겨울 후드 덕다운 롱 패딩 점퍼">
-  <div class="card-top"><span class="model">CW-IH-213</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-IH-213</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 겨울 후드 덕다운 롱 패딩 점퍼</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13887005453" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ih-213-joinus-hood-duck-down-long-padding.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-177 여성 울 하운드투스 체크 트위드 하프 코트">
-  <div class="card-top"><span class="model">CW-CH-177</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-177</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 울 하운드투스 체크 트위드 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13892153503" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-half-coat-3-comparison-cw-ch-177-227-405.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-227 여성 트위드 하프 코트">
-  <div class="card-top"><span class="model">CW-CH-227</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-227</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 트위드 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13807930892" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-half-coat-3-comparison-cw-ch-177-227-405.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ih-218 부분 니트 후드 덕다운 패딩 롱아우터">
-  <div class="card-top"><span class="model">CW-IH-218</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-IH-218</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>부분 니트 후드 덕다운 패딩 롱아우터</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13886211258" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ih-218-joinus-knit-hood-duckdown-long-padding.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-405 체크 핸드메이드 하프 모직 코트">
-  <div class="card-top"><span class="model">CW-CH-405</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-405</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>체크 핸드메이드 하프 모직 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13859017447" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-half-coat-3-comparison-cw-ch-177-227-405.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="ew-ch-316 여성 폭스퍼 카라 울 하프 코트">
-  <div class="card-top"><span class="model">EW-CH-316</span><span class="disc">80% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">EW-CH-316</span><span class="disc">80% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 폭스퍼 카라 울 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13913428796" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/ew-ch-316-joinus-foxfur-collar-wool-half-coat.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="ew-jk-223 여성 금장 버튼 노카라 트위드 자켓">
-  <div class="card-top"><span class="model">EW-JK-223</span><span class="disc">80% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">EW-JK-223</span><span class="disc">80% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 금장 버튼 노카라 트위드 자켓</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13913392606" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/ew-jk-223-joinus-gold-button-collarless-tweed-jacket.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-jk-155 여성 노카라 모직 자켓 (브로치없음)">
-  <div class="card-top"><span class="model">CW-JK-155</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-JK-155</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 노카라 모직 자켓 (브로치없음)</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13856934807" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-jk-155-joinus-mustard-wool-jacket.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-256 여성 캐시미어 혼방 후드 롱 코트">
-  <div class="card-top"><span class="model">CW-CH-256</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-256</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 캐시미어 혼방 후드 롱 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13876121423" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-256-joinus-cashmere-blend-hood-long-coat-khaki-mg.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-258 여성 겨울 캐시미어 울 후드 롱 코트">
-  <div class="card-top"><span class="model">CW-CH-258</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-258</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 겨울 캐시미어 울 후드 롱 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13886241543" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-138 여성 모 76% 혼방 하프 코트">
-  <div class="card-top"><span class="model">CW-CH-138</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-138</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 모 76% 혼방 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13898047283" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-138-joinus-wool-raccoon-blend-half-coat-ivory.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-139 여성 모 76% 혼방 하프 코트">
-  <div class="card-top"><span class="model">CW-CH-139</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-139</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 모 76% 혼방 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13878436928" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="fw-ih-334 폭스퍼 벨트 오리다운 하프 패딩">
-  <div class="card-top"><span class="model">FW-IH-334</span><span class="disc">73% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">FW-IH-334</span><span class="disc">73% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>폭스퍼 벨트 오리다운 하프 패딩</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13830200425" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/fw-ih-334-joinus-fox-fur-belt-down-half-padding.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-406 체크 핸드메이드 하프 모직 코트">
-  <div class="card-top"><span class="model">CW-CH-406</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-406</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>체크 핸드메이드 하프 모직 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13859018010" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-406-joinus-check-handmade-half-coat.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ih-133 양털 배색 덕다운 허리 스트링 점퍼">
-  <div class="card-top"><span class="model">CW-IH-133</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-IH-133</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>양털 배색 덕다운 허리 스트링 점퍼</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13856985950" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ih-133-joinus-wool-mix-duckdown-waist-string-jumper.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="dw-ch-614 여성 알파카 혼방 폭스퍼 하프 코트">
-  <div class="card-top"><span class="model">DW-CH-614</span><span class="disc">75% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">DW-CH-614</span><span class="disc">75% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 알파카 혼방 폭스퍼 하프 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13843231105" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-winter-half-coat-jacket-3-comparison-dw614-ew413-cw614.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ih-235 반후드 셔링넥 덕다운 패딩점퍼">
-  <div class="card-top"><span class="model">CW-IH-235</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-IH-235</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>반후드 셔링넥 덕다운 패딩점퍼</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13859025584" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ih-235-joinus-half-hood-shirring-neck-duckdown-jumper.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="outer" data-q="cw-ch-255 여성 캐시미어 혼방 후드 롱 코트">
-  <div class="card-top"><span class="model">CW-CH-255</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-CH-255</span><span class="disc">90% 할인</span></div>
   <p class="cat">코트·패딩·자켓 <span lang="zh-CN">大衣·羽绒服·外套</span></p>
   <h3>여성 캐시미어 혼방 후드 롱 코트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13876121021" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-ch-255-joinus-cashmere-hood-long-coat.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="knit" data-q="cw-sl-106 여성 터틀넥 숄 니트 풀오버 스웨터">
-  <div class="card-top"><span class="model">CW-SL-106</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-SL-106</span><span class="disc">90% 할인</span></div>
   <p class="cat">니트 <span lang="zh-CN">针织衫</span></p>
   <h3>여성 터틀넥 숄 니트 풀오버 스웨터</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13901557656" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-sl-106-joinus-turtleneck-shawl-knit-sweater-wine.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="knit" data-q="fw-sl-913 여성 베이지 목폴라 긴팔 니트 상의">
-  <div class="card-top"><span class="model">FW-SL-913</span><span class="disc">73% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">FW-SL-913</span><span class="disc">73% 할인</span></div>
   <p class="cat">니트 <span lang="zh-CN">针织衫</span></p>
   <h3>여성 베이지 목폴라 긴팔 니트 상의</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13818631519" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-winter-knit-3-comparison-cw-kl-104-fw-sl-913-cw-sl-205.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="knit" data-q="cw-sl-205 큐빅 진주장식 라운드 니트티">
-  <div class="card-top"><span class="model">CW-SL-205</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-SL-205</span><span class="disc">90% 할인</span></div>
   <p class="cat">니트 <span lang="zh-CN">针织衫</span></p>
   <h3>큐빅 진주장식 라운드 니트티</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13858870917" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-winter-knit-3-comparison-cw-kl-104-fw-sl-913-cw-sl-205.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="knit" data-q="cw-sl-163 여성 반목 진주 프릴 니트 풀오버">
-  <div class="card-top"><span class="model">CW-SL-163</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-SL-163</span><span class="disc">90% 할인</span></div>
   <p class="cat">니트 <span lang="zh-CN">针织衫</span></p>
   <h3>여성 반목 진주 프릴 니트 풀오버</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13903242221" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-sl-163-joinus-pearl-frill-knit-pullover-wine.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="knit" data-q="cw-kl-924 여성 진주 넥라인 배색 니트">
-  <div class="card-top"><span class="model">CW-KL-924</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-KL-924</span><span class="disc">90% 할인</span></div>
   <p class="cat">니트 <span lang="zh-CN">针织衫</span></p>
   <h3>여성 진주 넥라인 배색 니트</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13858941752" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     
   </div>
 </article>
 <article class="card" data-cat="top" data-q="cw-kl-104 여성 펄 혼방 라운드 니트 티셔츠">
-  <div class="card-top"><span class="model">CW-KL-104</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-KL-104</span><span class="disc">90% 할인</span></div>
   <p class="cat">티셔츠·상의 <span lang="zh-CN">上衣·T恤</span></p>
   <h3>여성 펄 혼방 라운드 니트 티셔츠</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13858880951" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/joinus-winter-knit-3-comparison-cw-kl-104-fw-sl-913-cw-sl-205.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="top" data-q="fw-kl-904 여성 기모 브라운 배색 티셔츠">
-  <div class="card-top"><span class="model">FW-KL-904</span><span class="disc">73% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">FW-KL-904</span><span class="disc">73% 할인</span></div>
   <p class="cat">티셔츠·상의 <span lang="zh-CN">上衣·T恤</span></p>
   <h3>여성 기모 브라운 배색 티셔츠</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13832982324" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/fw-kl-904-joinus-fleece-cowl-neck-color-block-tee.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="pants" data-q="cw-pl-994 여성 기모 스판 밴딩 팬츠 바지">
-  <div class="card-top"><span class="model">CW-PL-994</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-PL-994</span><span class="disc">90% 할인</span></div>
   <p class="cat">팬츠 <span lang="zh-CN">裤装</span></p>
   <h3>여성 기모 스판 밴딩 팬츠 바지</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13840653155" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://alltoday1.tistory.com/entry/%EC%A1%B0%EC%9D%B4%EB%84%88%EC%8A%A4-%EA%B8%B0%EB%AA%A8-%EC%8A%A4%ED%8C%90-%EB%B0%B4%EB%94%A9-%ED%8C%AC%EC%B8%A0-CW-PL-994-%EB%8B%A4%ED%81%AC%EB%B8%8C%EB%9D%BC%EC%9A%B4-55-88-17800%EC%9B%90-%EC%82%B4%EB%A7%8C%ED%95%A0%EA%B9%8C" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="pants" data-q="cw-pl-943 밴딩 뒷포켓 슬림핏 기모 팬츠">
-  <div class="card-top"><span class="model">CW-PL-943</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-PL-943</span><span class="disc">90% 할인</span></div>
   <p class="cat">팬츠 <span lang="zh-CN">裤装</span></p>
   <h3>밴딩 뒷포켓 슬림핏 기모 팬츠</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13859215030" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     <a class="card-review" href="https://ojittambang.blogspot.com/2026/12/cw-pl-943-joinus-band-waist-back-pocket-slim-fit-fleece-pants.html" target="_blank" rel="noopener">가이드 글 보기 · 查看评测 →</a>
   </div>
 </article>
 <article class="card" data-cat="pants" data-q="cw-pl-225 바지 기모 밴딩 슬림핏 팬츠">
-  <div class="card-top"><span class="model">CW-PL-225</span><span class="disc">90% <small>이월상품에 한하여</small></span></div>
+  <div class="card-top"><span class="model">CW-PL-225</span><span class="disc">90% 할인</span></div>
   <p class="cat">팬츠 <span lang="zh-CN">裤装</span></p>
   <h3>바지 기모 밴딩 슬림핏 팬츠</h3>
-  <p class="card-note">할인율·가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">折扣与选项请以智能商店为准</span></p>
+  <p class="card-rule">이월상품에 한하여 <span lang="zh-CN">过季库存商品</span></p>
+  <p class="card-note">가격·옵션은 스마트스토어에서 확인 <span lang="zh-CN">价格与选项请以智能商店为准</span></p>
   <div class="card-links">
     <a class="card-cta" href="https://smartstore.naver.com/newguro209/products/13859197271" target="_blank" rel="noopener">스마트스토어에서 보기 <span lang="zh-CN">查看商品</span> →</a>
     
