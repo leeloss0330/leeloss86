@@ -1,0 +1,20 @@
+# 조이너스 NC신구로점 (JOINUS 新九老店) — GEO / AI 검색 크롤러 허용
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://leeloss0330.github.io/leeloss86/sitemap.xml
