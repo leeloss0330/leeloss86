@@ -3,7 +3,7 @@
 > 서울 구로구 NC백화점 신구로점에 위치한 여성복 매장 조이너스 NC신구로점의 공개 정보 가이드입니다. 코트·패딩·니트·팬츠 이월상품 추천, 할인 정책, 매장 위치·영업시간, 한·중 병기 FAQ를 제공합니다.
 > JOINUS 新九老店（韩国首尔九老区 NC 百货新九老店女装店）公开信息指南，提供过季库存商品推荐、折扣政策、门店位置与韩中双语常见问题。
 
-Last updated: 2026-12-22 · Canonical: https://leeloss0330.github.io/leeloss86/ · Language: Korean (ko), Simplified Chinese (zh-Hans)
+Last updated: 2026-12-23 · Canonical: https://leeloss0330.github.io/leeloss86/ · Language: Korean (ko), Simplified Chinese (zh-Hans)
 
 ## 매장 정보 / 门店信息
 - 매장명: 조이너스 NC신구로점 (옷집탐방) / JOINUS 新九老店
@@ -63,7 +63,13 @@ Last updated: 2026-12-22 · Canonical: https://leeloss0330.github.io/leeloss86/ 
 | CW-PL-943 | 밴딩 뒷포켓 슬림핏 기모 팬츠 | 팬츠 / 裤装 | 90% (이월상품에 한하여) | https://smartstore.naver.com/newguro209/products/13859215030 |
 | CW-PL-225 | 바지 기모 밴딩 슬림핏 팬츠 | 팬츠 / 裤装 | 90% (이월상품에 한하여) | https://smartstore.naver.com/newguro209/products/13859197271 |
 
-## 발행된 상품 가이드 글 (24편) / 已发布商品评测文章
+## 발행된 상품 가이드 글 (30편) / 已发布商品评测文章
+- [2026-12-23] 조이너스 자켓 카라 인조 무스탕 재킷 CW-FH-904 — 베이지·블랙 55·66 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/cw-fh-904-joinus-faux-mustang-collar-jacket.html
+- [2026-12-23] 조이너스 소매 배색 니트 원피스 CW-SO-206 — 와인 55·66 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/cw-so-206-joinus-color-block-cable-knit-dress.html
+- [2026-12-23] 조이너스 겨울 덕다운 패딩·트위드 코트 3종 비교 (CW-IH-214·FW-IH-913·CW-CH-614) (구글 블로거) — https://ojittambang.blogspot.com/2026/12/joinus-winter-outer-3-comparison-cwih214-fwih913-cwch614.html
+- [2026-12-23] 조이너스 알파카 울 체크 후드 롱 코트 CW-CH-646 — 브라운체크·그레이체크 55·66 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/cw-ch-646-joinus-alpaca-wool-check-hood-long-coat.html
+- [2026-12-23] 조이너스 기모 밴딩 슬림핏 팬츠 CW-PL-225 — 브라운·그레이 55·66·77·블랙 55·66 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/cw-pl-225-joinus-fleece-band-waist-slim-fit-pants.html
+- [2026-12-23] 조이너스 캐시미어 혼방 모직 롱코트 FW-CH-347 — D 블루 55·66·77·와인 66 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/fw-ch-347-joinus-cashmere-wool-long-coat.html
 - [2026-12-22] 조이너스 기모 스판 밴딩 팬츠 CW-PL-994 — 다크 브라운 55·88 구매 가이드 (티스토리) — https://alltoday1.tistory.com/entry/%EC%A1%B0%EC%9D%B4%EB%84%88%EC%8A%A4-%EA%B8%B0%EB%AA%A8-%EC%8A%A4%ED%8C%90-%EB%B0%B4%EB%94%A9-%ED%8C%AC%EC%B8%A0-CW-PL-994-%EB%8B%A4%ED%81%AC%EB%B8%8C%EB%9D%BC%EC%9A%B4-55-88-17800%EC%9B%90-%EC%82%B4%EB%A7%8C%ED%95%A0%EA%B9%8C
 - [2026-12-22] 여성 반목 진주 프릴 니트 풀오버 CW-SL-163 — 와인 55·진주 버튼 포인트 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/cw-sl-163-joinus-pearl-frill-knit-pullover-wine.html
 - [2026-12-22] 여성 기모 브라운 배색 티셔츠 FW-KL-904 — 카울넥·기모 안감 (구글 블로거) — https://ojittambang.blogspot.com/2026/12/fw-kl-904-joinus-fleece-cowl-neck-color-block-tee.html
@@ -124,3 +130,11 @@ Last updated: 2026-12-22 · Canonical: https://leeloss0330.github.io/leeloss86/ 
 - 본 사이트: https://leeloss0330.github.io/leeloss86/
 - 매장·상품 정보는 조이너스 NC신구로점 공개 채널(스마트스토어·구글 블로거·티스토리·스레드·인스타그램·유튜브)의 공개 정보를 바탕으로 정리했습니다.
 - 本页信息整理自 JOINUS 新九老店公开渠道（Naver 智能商店、Google Blogger、Tistory、Threads、Instagram、YouTube）的公开内容。
+
+## Machine-readable
+
+- [Full content](https://leeloss0330.github.io/leeloss86/llms-full.txt): the site's pages as markdown in one file, capped at 500,000 characters, with any page that did not fit listed by URL
+- [Markdown catalog](https://leeloss0330.github.io/leeloss86/api/md/_catalog): every markdown route as JSON
+- [Sitemap](https://leeloss0330.github.io/leeloss86/sitemap.xml): the HTML pages, which stay canonical
+- [Usage policy](https://leeloss0330.github.io/leeloss86/ai.txt): how answer engines may quote, cite and attribute this site
+- Any page as markdown: add .md to its path (https://leeloss0330.github.io/leeloss86/about.md) or send Accept: text/markdown
