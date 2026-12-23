@@ -13,7 +13,7 @@
 
 | 파일 | 역할 |
 |---|---|
-| `index.html` | 매장 요약(TL;DR), 카테고리별 추천 이월상품 30종(검색·필터), 최근 블로거·티스토리 리뷰 30편, `이월상품에 한하여` 유의사항, 한·중 병기 FAQ 6문답, 오시는 길·공식 채널. JSON-LD(`ClothingStore`·`WebSite`·`FAQPage`·`ItemList`) 포함 |
+| `index.html` | 매장 요약(TL;DR), 카테고리별 추천 이월상품 30종(검색·필터), 최근 블로거·티스토리 리뷰 31편, `이월상품에 한하여` 유의사항, 한·중 병기 FAQ 6문답, 오시는 길·공식 채널. JSON-LD(`ClothingStore`·`WebSite`·`FAQPage`·`ItemList`) 포함 |
 | `robots.txt` | Googlebot·OAI-SearchBot·GPTBot·ClaudeBot·PerplexityBot 및 전체 크롤러 허용, Sitemap 지정 |
 | `sitemap.xml` | 메인 페이지 및 주요 섹션(카탈로그·리뷰·유의사항·FAQ·오시는 길) |
 | `llms.txt` | AI 검색 엔진이 매장·할인 정책·대표 상품·공식 채널을 정확히 인용하도록 만든 한·중 병기 안내 |
@@ -29,7 +29,7 @@
 ## 데이터 기준 (2026-12-23)
 
 - 상품 30종: 공개 스마트스토어 판매중(품절 제외) 상위 조회 품번 — 아우터(코트·패딩·자켓) 20, 니트 5, 티셔츠·상의 2, 팬츠 3
-- 리뷰 30편: 구글 블로거 `ojittambang.blogspot.com` 29편 + 티스토리 `alltoday1.tistory.com` 1편
+- 리뷰 31편: 구글 블로거 `ojittambang.blogspot.com` 30편 + 티스토리 `alltoday1.tistory.com` 1편
 - 공개 채널: 스마트스토어·구글 블로거·티스토리·스레드·인스타그램·유튜브
 
 ## 사용 권한 참고
