@@ -1,15 +1,15 @@
 {
   "site": "https://leeloss0330.github.io/leeloss86",
-  "generated": "2026-12-23",
+  "generated": "2026-12-26",
   "routes": [
     {
       "path": "/",
       "title": "조이너스 NC신구로점 (JOINUS 新九老店) | 이월상품 가이드 · 코트/패딩/니트/팬츠 카탈로그",
-      "description": "조이너스 NC신구로점(JOINUS 新九老店) 공식 가이드 허브. 서울 구로 NC백화점 신구로점 여성복 이월상품 코트·패딩·니트·팬츠 추천 30종, 구글 블로거·티스토리 리뷰 31편, 한·중 병기 FAQ와 오시는 길. 할인은 이월상품에 한하여 적용됩니다. 过季库存商品折扣指南。",
+      "description": "조이너스 NC신구로점(JOINUS 新九老店) 공식 가이드 허브. 서울 구로 NC백화점 신구로점 여성복 이월상품 코트·패딩·니트·팬츠 추천 30종, 구글 블로거·티스토리 리뷰 51편, 한·중 병기 FAQ와 오시는 길. 할인은 이월상품에 한하여 적용됩니다. 过季库存商品折扣指南。",
       "canonical": "https://leeloss0330.github.io/leeloss86/",
       "markdown": "https://leeloss0330.github.io/leeloss86/index.md",
-      "lastModified": "2026-12-23",
-      "tokens": 4433,
+      "lastModified": "2026-12-26",
+      "tokens": 5010,
       "inLlmsFull": true
     }
   ],
@@ -20,6 +20,10 @@
     },
     {
       "path": "/#reviews",
+      "reason": "single-page anchor (same index.html as /)"
+    },
+    {
+      "path": "/#videos",
       "reason": "single-page anchor (same index.html as /)"
     },
     {
