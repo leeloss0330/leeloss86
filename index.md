@@ -3,7 +3,7 @@
 > 조이너스 NC신구로점(JOINUS 新九老店) 공식 가이드 허브. 서울 구로 NC백화점 신구로점 여성복 이월상품 코트·패딩·니트·팬츠 추천 30종, 구글 블로거·티스토리 리뷰 82편, 한·중 병기 FAQ와 오시는 길. 할인은 이월상품에 한하여 적용됩니다. 过季库存商品折扣指南。
 
 Canonical: https://leeloss0330.github.io/leeloss86/
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 NC백화점 신구로점 · 여성복 · 이월상품에 한하여
 
@@ -514,6 +514,16 @@ CF-OP-145
 最新 10 秒实拍短视频
 
 스레드·인스타그램 릴스·유튜브 쇼츠에 함께 공개한 10초 세로 상품 소개 영상입니다. 같은 영상을 세 채널의 링크로 바로 볼 수 있습니다. 同步发布在 Threads、Instagram Reels 与 YouTube Shorts 的 10 秒竖版商品短视频，可通过三个渠道链接直接观看。
+
+10초 실사 영상 2027-01-01
+
+### CW-OP-604 여성 프릴넥 정장 H라인 원피스 — 10초 실사 영상
+
+10초 실사 영상 · 블랙 55·66 (77 품절) · 이월상품에 한하여 90% 할인 · 따뜻한 앰버 조명의 클래식 빈티지 와인 바 실내→겨울 오후 북촌 한옥 골목길 2단계 배경
+
+CW-OP-604
+
+[스레드](https://www.threads.com/@paesyong/post/DhpswW0ipo5) [인스타 릴스](https://www.instagram.com/reel/Dhps8j1Pya5/) [유튜브 쇼츠](https://www.youtube.com/shorts/OpjWiO7ErZI) [스마트스토어](https://smartstore.naver.com/newguro209/products/13859082069)
 
 10초 실사 영상 2027-01-01
 
